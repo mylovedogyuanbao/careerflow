@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- H 表盘夜空风：24 小时表盘，金色弧是已安排的时段，月点是「现在」 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#2A2C52" android:strokeWidth="6" android:fillColor="#00000000"
+        android:pathData="M34,54 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0" />
+    <path android:strokeColor="#F6D58E" android:strokeWidth="6" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M54,34 A20,20 0 1,1 35.21,60.84" />
+    <path android:fillColor="#B8B6F0" android:pathData="M52.8,43 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0" />
+    <path android:fillColor="#B8B6F0" android:pathData="M63.8,54 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0" />
+    <path android:fillColor="#B8B6F0" android:pathData="M52.8,65 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0" />
+    <path android:fillColor="#B8B6F0" android:pathData="M41.8,54 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0" />
+    <path android:fillColor="#4DF6D58E" android:pathData="M27.2,60.84 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+    <path android:fillColor="#F6D58E" android:pathData="M30.21,60.84 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#12132B" android:pathData="M33.21,60.84 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+</vector>

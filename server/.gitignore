@@ -1,0 +1,8 @@
+.env
+.venv/
+data/
+deploy/tls/
+__pycache__/
+.pytest_cache/
+.deploy.env
+REVISION

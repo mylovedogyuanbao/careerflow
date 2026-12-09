@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 备案完成前以 IP 加自签名证书提供 HTTPS，App 只额外信任这一张证书（03 §3.2.2）；不允许明文 HTTP -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="@raw/server_cert" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

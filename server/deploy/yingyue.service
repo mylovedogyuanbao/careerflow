@@ -1,0 +1,15 @@
+[Unit]
+Description=Yingyue cloud service (Beta 0.1)
+After=network-online.target
+
+[Service]
+User=yingyue
+WorkingDirectory=/opt/yingyue
+ExecStart=/opt/yingyue/.venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8443 --ssl-keyfile deploy/tls/server.key --ssl-certfile deploy/tls/server.crt --workers 1 --no-access-log
+Restart=always
+RestartSec=5
+MemoryMax=600M
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,11 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+app/src/main/res/raw/server_cert
+.kotlin/
+**/build/
+*.apk
+*.jks
+*.keystore
